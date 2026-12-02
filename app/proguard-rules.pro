@@ -1,0 +1,1 @@
+-keep class com.rodrixlf3.zlibandroid.data.remote.** { *; }
